@@ -1,0 +1,16 @@
+{
+  "name": "em925-chatbot-presentation",
+  "version": "1.0.0",
+  "description": "EM925 智慧電商客服自動化工作流簡報",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["presentation", "ai", "chatbot", "em925"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
